@@ -1,0 +1,2579 @@
+{
+  "project": "THE DIVIDING NORM",
+  "datasetTitle": "NORM ATLAS — 100 Candidate Classification Standards",
+  "version": "1.0",
+  "language": "en",
+  "total": 100,
+  "editorialDisclaimer": "This is a curated research and ideation atlas, not a claim that all 100 entries are equivalent forms of discrimination or empirically documented hierarchies. Some are playful debates, some are community identity boundaries, some are stereotypes, and some are institutional classifications. Each record has an evidenceStatus and editorialNote.",
+  "sequenceLogic": "The sequence moves from arbitrary everyday differences through consumer, fandom, appearance and personality labels into institutional and structural classifications. GENDER is item 100 and the final reveal.",
+  "graphModel": {
+    "primaryNodes": "Each NORM is a primary node.",
+    "secondaryNodes": "Each value in groups[] can become a child node of its NORM.",
+    "clusterNodes": "cluster is a curated thematic grouping node.",
+    "relationshipRules": [
+      "Connect each NORM to its own group nodes with CLASSIFIES.",
+      "Connect each NORM to its cluster with BELONGS_TO_CLUSTER.",
+      "Use relationTags to suggest cross-NORM links, but validate them manually.",
+      "Do not connect unrelated concepts randomly or infer hierarchy from visual proximity.",
+      "Do not equate playful preference disputes with institutional discrimination."
+    ],
+    "edgeTypes": [
+      "CLASSIFIES",
+      "BELONGS_TO_CLUSTER",
+      "SHARES_MECHANISM_WITH",
+      "SUPPORTED_BY_SOURCE"
+    ]
+  },
+  "norms": [
+    {
+      "order": 1,
+      "id": "norm-001",
+      "label": "BIG TOE SIZE",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "thought_experiment",
+      "groups": [
+        "LARGE",
+        "SMALL"
+      ],
+      "introduction": "A measurable bodily difference is turned into a sorting rule despite having no established social relevance.",
+      "relationTags": [
+        "arbitrary_parameter",
+        "body_measurement",
+        "binary"
+      ],
+      "evidenceStatus": "EDITORIAL THOUGHT EXPERIMENT",
+      "editorialNote": "Intentionally absurd opening; no real hierarchy is claimed.",
+      "sourceIds": []
+    },
+    {
+      "order": 2,
+      "id": "norm-002",
+      "label": "SOCK LENGTH",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "style_debate",
+      "groups": [
+        "NO-SHOW",
+        "ANKLE",
+        "CREW",
+        "KNEE-HIGH"
+      ],
+      "introduction": "Sock height became a generational fashion signal in online discussions contrasting millennial and Gen Z style.",
+      "relationTags": [
+        "appearance",
+        "fashion",
+        "generation",
+        "preference"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A playful stereotype, not a reliable way to identify someone's generation.",
+      "sourceIds": [
+        "sock_guardian",
+        "sock_vogue"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "norm-003",
+      "label": "TOILET PAPER ORIENTATION",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "household_preference",
+      "groups": [
+        "OVER",
+        "UNDER",
+        "NO PREFERENCE"
+      ],
+      "introduction": "A household arrangement becomes a miniature argument about the correct way to do an ordinary task.",
+      "relationTags": [
+        "household",
+        "preference",
+        "binary"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Keep NO PREFERENCE visible.",
+      "sourceIds": [
+        "neal_settle",
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "norm-004",
+      "label": "PIZZA TOPPING",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "food_preference",
+      "groups": [
+        "PINEAPPLE",
+        "NO PINEAPPLE"
+      ],
+      "introduction": "A topping preference becomes a highly visible online identity marker and recurring food argument.",
+      "relationTags": [
+        "food",
+        "preference",
+        "internet_debate"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Neither preference is objectively correct.",
+      "sourceIds": [
+        "neal_settle",
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "norm-005",
+      "label": "HOT DOG TAXONOMY",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "definition_dispute",
+      "groups": [
+        "SANDWICH",
+        "NOT A SANDWICH"
+      ],
+      "introduction": "People apply competing definitions to decide whether a hot dog belongs to the sandwich category.",
+      "relationTags": [
+        "food",
+        "definition",
+        "classification"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A classification dispute about an object, not discrimination against people.",
+      "sourceIds": [
+        "neal_settle",
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "norm-006",
+      "label": "CEREAL ORDER",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "household_preference",
+      "groups": [
+        "CEREAL FIRST",
+        "MILK FIRST"
+      ],
+      "introduction": "The order of two routine actions becomes a recognisable internet disagreement.",
+      "relationTags": [
+        "food",
+        "household",
+        "preference"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Low-stakes comic material.",
+      "sourceIds": [
+        "neal_settle",
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "norm-007",
+      "label": "CEREAL TAXONOMY",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "definition_dispute",
+      "groups": [
+        "SOUP",
+        "NOT SOUP"
+      ],
+      "introduction": "A familiar breakfast food is tested against the boundaries of another food category.",
+      "relationTags": [
+        "food",
+        "definition",
+        "classification"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Shows how definitions create opposing camps.",
+      "sourceIds": [
+        "neal_settle"
+      ]
+    },
+    {
+      "order": 8,
+      "id": "norm-008",
+      "label": "PEANUT BUTTER TEXTURE",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "food_preference",
+      "groups": [
+        "SMOOTH",
+        "CRUNCHY"
+      ],
+      "introduction": "A texture preference creates two recognisable consumer camps.",
+      "relationTags": [
+        "food",
+        "preference",
+        "consumer"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A low-stakes preference dispute.",
+      "sourceIds": [
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "norm-009",
+      "label": "PANCAKES OR WAFFLES",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "food_preference",
+      "groups": [
+        "PANCAKES",
+        "WAFFLES"
+      ],
+      "introduction": "Two similar breakfast foods become rival preferences and playful identity choices.",
+      "relationTags": [
+        "food",
+        "preference",
+        "consumer"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Do not invent a hierarchy beyond playful rivalry.",
+      "sourceIds": [
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 10,
+      "id": "norm-010",
+      "label": "WATER WETNESS",
+      "cluster": "EVERYDAY / FOOD",
+      "classificationType": "definition_dispute",
+      "groups": [
+        "WET",
+        "NOT WET"
+      ],
+      "introduction": "A basic question about the meaning of wetness became a recurring online philosophical argument.",
+      "relationTags": [
+        "language",
+        "definition",
+        "internet_debate"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A useful example of how definitions create opposing camps.",
+      "sourceIds": [
+        "neal_settle",
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 11,
+      "id": "norm-011",
+      "label": "PHONE OS",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "consumer_platform_identity",
+      "groups": [
+        "iOS",
+        "ANDROID"
+      ],
+      "introduction": "A phone operating system can become a visible social signal, especially through messaging compatibility.",
+      "relationTags": [
+        "technology",
+        "brand",
+        "consumer_identity",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL PERCEPTION",
+      "editorialNote": "Do not claim every user discriminates.",
+      "sourceIds": [
+        "green_bubble"
+      ]
+    },
+    {
+      "order": 12,
+      "id": "norm-012",
+      "label": "COMPUTER OS",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "technology_identity",
+      "groups": [
+        "WINDOWS",
+        "macOS",
+        "LINUX",
+        "OTHER"
+      ],
+      "introduction": "Operating-system preferences become technical identities associated with usability, openness and control.",
+      "relationTags": [
+        "technology",
+        "platform",
+        "identity"
+      ],
+      "evidenceStatus": "CULTURAL / COMMUNITY DEBATE",
+      "editorialNote": "Ecosystems, not fixed personality types.",
+      "sourceIds": [
+        "mac_pc",
+        "pcmr"
+      ]
+    },
+    {
+      "order": 13,
+      "id": "norm-013",
+      "label": "PC VS CONSOLE",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "gaming_platform_identity",
+      "groups": [
+        "PC",
+        "CONSOLE"
+      ],
+      "introduction": "Gaming hardware distinguishes players, with performance, cost and flexibility used as competing status claims.",
+      "relationTags": [
+        "gaming",
+        "consumer_identity",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET SUBCULTURE",
+      "editorialNote": "PC Master Race is a self-aware elitist meme, not a factual hierarchy.",
+      "sourceIds": [
+        "pcmr",
+        "console_wars"
+      ]
+    },
+    {
+      "order": 14,
+      "id": "norm-014",
+      "label": "CONSOLE PLATFORM",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "brand_fandom",
+      "groups": [
+        "PLAYSTATION",
+        "XBOX",
+        "NINTENDO",
+        "PC"
+      ],
+      "introduction": "Gaming platforms become rival camps with fan identities and recurring online arguments.",
+      "relationTags": [
+        "gaming",
+        "brand",
+        "fandom",
+        "competition"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Distinguish brand rivalry from discrimination.",
+      "sourceIds": [
+        "console_wars"
+      ]
+    },
+    {
+      "order": 15,
+      "id": "norm-015",
+      "label": "WEB BROWSER",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "software_preference",
+      "groups": [
+        "CHROME",
+        "SAFARI",
+        "FIREFOX",
+        "EDGE",
+        "OTHER"
+      ],
+      "introduction": "Browser choice reflects priorities around privacy, speed, compatibility and ecosystem integration.",
+      "relationTags": [
+        "technology",
+        "consumer_choice",
+        "preference"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Find a concrete community debate before presenting it as a hierarchy.",
+      "sourceIds": []
+    },
+    {
+      "order": 16,
+      "id": "norm-016",
+      "label": "SEARCH ENGINE",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "platform_preference",
+      "groups": [
+        "GOOGLE",
+        "BING",
+        "DUCKDUCKGO",
+        "OTHER"
+      ],
+      "introduction": "Search-engine choice can signal trust in convenience, privacy and corporate power.",
+      "relationTags": [
+        "technology",
+        "privacy",
+        "consumer_choice"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not claim a stable social hierarchy without evidence.",
+      "sourceIds": []
+    },
+    {
+      "order": 17,
+      "id": "norm-017",
+      "label": "MUSIC STREAMING PLATFORM",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "platform_fandom",
+      "groups": [
+        "SPOTIFY",
+        "APPLE MUSIC",
+        "YOUTUBE MUSIC",
+        "OTHER"
+      ],
+      "introduction": "Music services compete through catalogue, recommendations, audio quality and ecosystem identity.",
+      "relationTags": [
+        "technology",
+        "music",
+        "brand",
+        "consumer_choice"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Develop through platform-specific discourse.",
+      "sourceIds": []
+    },
+    {
+      "order": 18,
+      "id": "norm-018",
+      "label": "VINYL VS STREAMING",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "media_authenticity",
+      "groups": [
+        "VINYL",
+        "CD",
+        "DIGITAL STREAMING"
+      ],
+      "introduction": "Listening formats are framed as authentic, collectible or high-quality versus convenient and accessible.",
+      "relationTags": [
+        "music",
+        "media",
+        "authenticity",
+        "status"
+      ],
+      "evidenceStatus": "STATUS / CULTURAL CAPITAL RESEARCH",
+      "editorialNote": "Do not assert one format is objectively superior.",
+      "sourceIds": [
+        "status_signals",
+        "class_taste"
+      ]
+    },
+    {
+      "order": 19,
+      "id": "norm-019",
+      "label": "WIRED VS WIRELESS HEADPHONES",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "technology_preference",
+      "groups": [
+        "WIRED",
+        "WIRELESS"
+      ],
+      "introduction": "A hardware choice is framed through sound quality, convenience and aesthetic preference.",
+      "relationTags": [
+        "technology",
+        "consumer_choice",
+        "preference"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Potential enthusiast hierarchy; evidence needed.",
+      "sourceIds": []
+    },
+    {
+      "order": 20,
+      "id": "norm-020",
+      "label": "TABS VS SPACES",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "professional_convention",
+      "groups": [
+        "TABS",
+        "SPACES",
+        "BOTH"
+      ],
+      "introduction": "A code-formatting convention became a long-running developer argument and in-group joke.",
+      "relationTags": [
+        "technology",
+        "profession",
+        "convention",
+        "internet_debate"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Not a reliable measure of developer skill.",
+      "sourceIds": [
+        "createdebate"
+      ]
+    },
+    {
+      "order": 21,
+      "id": "norm-021",
+      "label": "VIM VS EMACS",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "developer_culture",
+      "groups": [
+        "VIM",
+        "EMACS",
+        "OTHER EDITOR"
+      ],
+      "introduction": "Text-editor preference can become a badge of technical experience and community membership.",
+      "relationTags": [
+        "technology",
+        "profession",
+        "subculture"
+      ],
+      "evidenceStatus": "CULTURAL / COMMUNITY DEBATE",
+      "editorialNote": "No universal winner.",
+      "sourceIds": [
+        "createdebate"
+      ]
+    },
+    {
+      "order": 22,
+      "id": "norm-022",
+      "label": "DARK MODE VS LIGHT MODE",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "interface_preference",
+      "groups": [
+        "DARK",
+        "LIGHT",
+        "SYSTEM"
+      ],
+      "introduction": "Interface appearance becomes a small identity signal and recurring debate about comfort and readability.",
+      "relationTags": [
+        "technology",
+        "design",
+        "preference"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Avoid medical claims without specific evidence.",
+      "sourceIds": [
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 23,
+      "id": "norm-023",
+      "label": "MECHANICAL VS MEMBRANE KEYBOARD",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "hardware_culture",
+      "groups": [
+        "MECHANICAL",
+        "MEMBRANE"
+      ],
+      "introduction": "Keyboard construction becomes a marker of enthusiast knowledge, tactile preference and spending priorities.",
+      "relationTags": [
+        "technology",
+        "consumer",
+        "enthusiast"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Validate with community sources.",
+      "sourceIds": []
+    },
+    {
+      "order": 24,
+      "id": "norm-024",
+      "label": "BLUE VS GREEN MESSAGE BUBBLES",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "interface_status_signal",
+      "groups": [
+        "BLUE",
+        "GREEN"
+      ],
+      "introduction": "A messaging interface colour can expose platform difference and become a social signal.",
+      "relationTags": [
+        "technology",
+        "platform",
+        "social_status",
+        "identity"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL PERCEPTION",
+      "editorialNote": "A visible proxy for OS choice, not a measure of personal worth.",
+      "sourceIds": [
+        "green_bubble"
+      ]
+    },
+    {
+      "order": 25,
+      "id": "norm-025",
+      "label": "DIGITAL VS PHYSICAL GAMES",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "ownership_preference",
+      "groups": [
+        "DIGITAL",
+        "PHYSICAL",
+        "COLLECTOR EDITION"
+      ],
+      "introduction": "Game ownership is debated through convenience, resale, preservation, collecting and access.",
+      "relationTags": [
+        "gaming",
+        "ownership",
+        "consumer_choice"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "A real consumer debate; status claims need evidence.",
+      "sourceIds": [
+        "console_wars"
+      ]
+    },
+    {
+      "order": 26,
+      "id": "norm-026",
+      "label": "MAC VS PC",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "brand_identity",
+      "groups": [
+        "MAC",
+        "PC"
+      ],
+      "introduction": "Apple's Mac-versus-PC advertising helped turn a product comparison into a cultural rivalry.",
+      "relationTags": [
+        "technology",
+        "brand",
+        "identity",
+        "internet_meme"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET MEME",
+      "editorialNote": "A documented advertising and meme rivalry.",
+      "sourceIds": [
+        "mac_pc"
+      ]
+    },
+    {
+      "order": 27,
+      "id": "norm-027",
+      "label": "LINUX USER VS MAINSTREAM OS USER",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "technical_subculture",
+      "groups": [
+        "LINUX",
+        "WINDOWS-MAC",
+        "OTHER"
+      ],
+      "introduction": "Open-source and proprietary operating systems can become symbols of technical identity and ideology.",
+      "relationTags": [
+        "technology",
+        "open_source",
+        "identity",
+        "subculture"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not assume all Linux users share an ideology.",
+      "sourceIds": [
+        "console_wars"
+      ]
+    },
+    {
+      "order": 28,
+      "id": "norm-028",
+      "label": "SMARTPHONE PRICE TIER",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "consumer_status",
+      "groups": [
+        "FLAGSHIP",
+        "MID-RANGE",
+        "BUDGET"
+      ],
+      "introduction": "Device price tiers can become visible markers of purchasing power and perceived status.",
+      "relationTags": [
+        "technology",
+        "price",
+        "class",
+        "consumer_status"
+      ],
+      "evidenceStatus": "STATUS / CONSUMPTION CANDIDATE",
+      "editorialNote": "Do not infer income directly from a device.",
+      "sourceIds": [
+        "createdebate"
+      ]
+    },
+    {
+      "order": 29,
+      "id": "norm-029",
+      "label": "CAMERA SYSTEM",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "brand_fandom",
+      "groups": [
+        "CANON",
+        "NIKON",
+        "SONY",
+        "FUJIFILM",
+        "OTHER"
+      ],
+      "introduction": "Photography communities debate camera ecosystems, colour, ergonomics and professional credibility.",
+      "relationTags": [
+        "technology",
+        "brand",
+        "creative_identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Treat as enthusiast rivalry, not objective ranking.",
+      "sourceIds": []
+    },
+    {
+      "order": 30,
+      "id": "norm-030",
+      "label": "AI-ASSISTED VS MANUAL CREATION",
+      "cluster": "DIGITAL / TECHNOLOGY",
+      "classificationType": "authorship_debate",
+      "groups": [
+        "AI-ASSISTED",
+        "MANUAL",
+        "HYBRID"
+      ],
+      "introduction": "Creative communities debate whether AI assistance changes authorship, skill, originality and legitimacy.",
+      "relationTags": [
+        "technology",
+        "creativity",
+        "authorship",
+        "professional_identity"
+      ],
+      "evidenceStatus": "DOCUMENTED CONTEMPORARY DEBATE",
+      "editorialNote": "Keep arguments plural; do not label either group as less creative.",
+      "sourceIds": []
+    },
+    {
+      "order": 31,
+      "id": "norm-031",
+      "label": "MARVEL VS DC",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "franchise_fandom",
+      "groups": [
+        "MARVEL",
+        "DC"
+      ],
+      "introduction": "Fans sort themselves into rival superhero universes and debate characters, storytelling and influence.",
+      "relationTags": [
+        "entertainment",
+        "fandom",
+        "brand",
+        "identity"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A fan rivalry, not a social hierarchy.",
+      "sourceIds": [
+        "fandom_hierarchy"
+      ]
+    },
+    {
+      "order": 32,
+      "id": "norm-032",
+      "label": "STAR WARS VS STAR TREK",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "franchise_fandom",
+      "groups": [
+        "STAR WARS",
+        "STAR TREK"
+      ],
+      "introduction": "Two science-fiction franchises are treated as competing cultural identities by some fans.",
+      "relationTags": [
+        "entertainment",
+        "fandom",
+        "identity"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Keep the rivalry playful.",
+      "sourceIds": [
+        "fandom_hierarchy",
+        "fandom_identity"
+      ]
+    },
+    {
+      "order": 33,
+      "id": "norm-033",
+      "label": "SUB VS DUB",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "media_authenticity",
+      "groups": [
+        "SUBTITLED",
+        "DUBBED"
+      ],
+      "introduction": "Audiences debate whether original-language audio with subtitles or dubbed versions offer the better experience.",
+      "relationTags": [
+        "entertainment",
+        "language",
+        "authenticity",
+        "fandom"
+      ],
+      "evidenceStatus": "CULTURAL / COMMUNITY DEBATE",
+      "editorialNote": "Do not equate one preference with greater cultural knowledge.",
+      "sourceIds": [
+        "meme_elitism",
+        "class_taste"
+      ]
+    },
+    {
+      "order": 34,
+      "id": "norm-034",
+      "label": "ANIME VS MANGA",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "media_format",
+      "groups": [
+        "ANIME",
+        "MANGA",
+        "BOTH"
+      ],
+      "introduction": "Fans distinguish animated and printed forms of stories, debating pacing, fidelity and artistic detail.",
+      "relationTags": [
+        "entertainment",
+        "media",
+        "fandom",
+        "format"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "A format preference rather than a stable hierarchy.",
+      "sourceIds": []
+    },
+    {
+      "order": 35,
+      "id": "norm-035",
+      "label": "BOOK VS FILM ADAPTATION",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "adaptation_authenticity",
+      "groups": [
+        "BOOK FIRST",
+        "FILM FIRST",
+        "BOTH"
+      ],
+      "introduction": "Audiences debate whether the original book or screen adaptation is the definitive version.",
+      "relationTags": [
+        "entertainment",
+        "media",
+        "authenticity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Useful for canon and authenticity disputes.",
+      "sourceIds": []
+    },
+    {
+      "order": 36,
+      "id": "norm-036",
+      "label": "CANON VS FANON",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "fandom_legitimacy",
+      "groups": [
+        "CANON",
+        "FANON"
+      ],
+      "introduction": "Fandoms distinguish officially established story material from interpretations created by fans.",
+      "relationTags": [
+        "entertainment",
+        "fandom",
+        "authority",
+        "legitimacy"
+      ],
+      "evidenceStatus": "CULTURAL / COMMUNITY DEBATE",
+      "editorialNote": "An authority boundary within fan communities.",
+      "sourceIds": []
+    },
+    {
+      "order": 37,
+      "id": "norm-037",
+      "label": "TEAM EDWARD VS TEAM JACOB",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "character_fandom",
+      "groups": [
+        "TEAM EDWARD",
+        "TEAM JACOB"
+      ],
+      "introduction": "The Twilight love-triangle debate encouraged fans to identify with one fictional character and oppose another camp.",
+      "relationTags": [
+        "entertainment",
+        "fandom",
+        "identity",
+        "internet_debate"
+      ],
+      "evidenceStatus": "DOCUMENTED POP-CULTURE DEBATE",
+      "editorialNote": "A fictional preference becomes a group identity.",
+      "sourceIds": []
+    },
+    {
+      "order": 38,
+      "id": "norm-038",
+      "label": "GROUP STAN VS SOLO STAN",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "fandom_hierarchy",
+      "groups": [
+        "GROUP STAN",
+        "SOLO STAN",
+        "CASUAL FAN"
+      ],
+      "introduction": "K-pop fandoms distinguish support for an entire group from exclusive support for an individual member, sometimes producing internal conflict and status hierarchies.",
+      "relationTags": [
+        "entertainment",
+        "fandom",
+        "loyalty",
+        "hierarchy"
+      ],
+      "evidenceStatus": "DOCUMENTED FANDOM RESEARCH",
+      "editorialNote": "Practices vary by fandom; avoid generalising.",
+      "sourceIds": []
+    },
+    {
+      "order": 39,
+      "id": "norm-039",
+      "label": "MAINSTREAM VS UNDERGROUND MUSIC",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "cultural_legitimacy",
+      "groups": [
+        "MAINSTREAM",
+        "UNDERGROUND",
+        "NICHE"
+      ],
+      "introduction": "Some music communities treat popularity as commercial compromise and obscurity as a signal of authenticity.",
+      "relationTags": [
+        "music",
+        "class_taste",
+        "authenticity",
+        "elitism"
+      ],
+      "evidenceStatus": "DOCUMENTED SUBCULTURE",
+      "editorialNote": "A strong example of taste as symbolic boundary.",
+      "sourceIds": []
+    },
+    {
+      "order": 40,
+      "id": "norm-040",
+      "label": "INDIE VS MAJOR LABEL",
+      "cluster": "ENTERTAINMENT / FANDOM",
+      "classificationType": "authenticity_economy",
+      "groups": [
+        "INDEPENDENT",
+        "MAJOR LABEL"
+      ],
+      "introduction": "Music production status is used to debate artistic independence, commercial success and authenticity.",
+      "relationTags": [
+        "music",
+        "industry",
+        "authenticity",
+        "status"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not assume independent work is always more authentic.",
+      "sourceIds": []
+    },
+    {
+      "order": 41,
+      "id": "norm-041",
+      "label": "SKINNY JEANS VS WIDE-LEG JEANS",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "generational_style",
+      "groups": [
+        "SKINNY",
+        "STRAIGHT",
+        "WIDE-LEG"
+      ],
+      "introduction": "Denim silhouettes became shorthand for generational taste in online debates about millennial and Gen Z fashion.",
+      "relationTags": [
+        "fashion",
+        "generation",
+        "appearance",
+        "trend"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "A fashion stereotype, not a generational test.",
+      "sourceIds": [
+        "sock_guardian",
+        "sock_vogue"
+      ]
+    },
+    {
+      "order": 42,
+      "id": "norm-042",
+      "label": "SIDE PART VS MIDDLE PART",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "generational_style",
+      "groups": [
+        "SIDE PART",
+        "MIDDLE PART"
+      ],
+      "introduction": "Hair parting was used in online jokes to distinguish millennial from Gen Z style.",
+      "relationTags": [
+        "fashion",
+        "generation",
+        "appearance",
+        "trend"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET DEBATE",
+      "editorialNote": "Trends are fluid, not universal.",
+      "sourceIds": [
+        "sock_guardian",
+        "sock_vogue"
+      ]
+    },
+    {
+      "order": 43,
+      "id": "norm-043",
+      "label": "LOW-RISE VS HIGH-RISE",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "fashion_preference",
+      "groups": [
+        "LOW-RISE",
+        "MID-RISE",
+        "HIGH-RISE"
+      ],
+      "introduction": "Waistline height is a visible fashion choice that cycles through generational trends and body-style debates.",
+      "relationTags": [
+        "fashion",
+        "body",
+        "generation",
+        "trend"
+      ],
+      "evidenceStatus": "CULTURAL / FASHION DEBATE",
+      "editorialNote": "Avoid implying one body type should wear one cut.",
+      "sourceIds": []
+    },
+    {
+      "order": 44,
+      "id": "norm-044",
+      "label": "GOLD VS SILVER JEWELLERY",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "style_preference",
+      "groups": [
+        "GOLD",
+        "SILVER",
+        "MIXED"
+      ],
+      "introduction": "Metal preference is treated as a personal style identity and linked to fashion rules.",
+      "relationTags": [
+        "fashion",
+        "appearance",
+        "preference"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Primarily an aesthetic preference; weak hierarchy evidence.",
+      "sourceIds": []
+    },
+    {
+      "order": 45,
+      "id": "norm-045",
+      "label": "LOGO LUXURY VS QUIET LUXURY",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "status_signalling",
+      "groups": [
+        "VISIBLE LOGO",
+        "DISCREET BRANDING"
+      ],
+      "introduction": "Visible branding and understated luxury can signal different strategies of status display and in-group recognition.",
+      "relationTags": [
+        "fashion",
+        "class",
+        "consumption",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED STATUS RESEARCH",
+      "editorialNote": "Do not equate understated branding with inherited wealth.",
+      "sourceIds": [
+        "old_money",
+        "status_signals",
+        "luxury_brand"
+      ]
+    },
+    {
+      "order": 46,
+      "id": "norm-046",
+      "label": "OLD MONEY VS NEW MONEY AESTHETIC",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "class_aesthetic",
+      "groups": [
+        "OLD-MONEY AESTHETIC",
+        "NEW-MONEY AESTHETIC"
+      ],
+      "introduction": "Online fashion trends use clothing and behaviour to imitate or distinguish inherited wealth from newly acquired wealth.",
+      "relationTags": [
+        "fashion",
+        "class",
+        "status",
+        "internet_trend"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET TREND",
+      "editorialNote": "Aesthetic labels are not reliable measures of family wealth.",
+      "sourceIds": [
+        "old_money",
+        "status_signals"
+      ]
+    },
+    {
+      "order": 47,
+      "id": "norm-047",
+      "label": "DESIGNER VS FAST FASHION",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "consumption_status",
+      "groups": [
+        "DESIGNER",
+        "HIGH-STREET",
+        "FAST FASHION"
+      ],
+      "introduction": "Clothing brands and price tiers can become shorthand for taste, income and ethical positioning.",
+      "relationTags": [
+        "fashion",
+        "class",
+        "consumption",
+        "status"
+      ],
+      "evidenceStatus": "STATUS / CONSUMPTION RESEARCH",
+      "editorialNote": "Price is not a measure of personal worth.",
+      "sourceIds": [
+        "status_signals",
+        "luxury_brand"
+      ]
+    },
+    {
+      "order": 48,
+      "id": "norm-048",
+      "label": "SNEAKER TIER",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "subculture_status",
+      "groups": [
+        "GENERAL RELEASE",
+        "LIMITED RELEASE",
+        "COLLECTOR",
+        "RESELLER"
+      ],
+      "introduction": "Sneaker communities distinguish ordinary purchases from rare releases, collecting knowledge and resale access.",
+      "relationTags": [
+        "fashion",
+        "collecting",
+        "scarcity",
+        "status",
+        "subculture"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNET SUBCULTURE",
+      "editorialNote": "Community-specific hierarchy shaped by scarcity and resale.",
+      "sourceIds": [
+        "sneakerheads"
+      ]
+    },
+    {
+      "order": 49,
+      "id": "norm-049",
+      "label": "HEELS VS FLATS",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "dress_norm",
+      "groups": [
+        "HEELS",
+        "FLATS",
+        "TRAINERS"
+      ],
+      "introduction": "Footwear can signal formality, gendered expectations and workplace dress codes.",
+      "relationTags": [
+        "fashion",
+        "gender_norm",
+        "workplace",
+        "appearance"
+      ],
+      "evidenceStatus": "SOCIAL PRACTICE CANDIDATE",
+      "editorialNote": "Meaning varies by culture and context.",
+      "sourceIds": []
+    },
+    {
+      "order": 50,
+      "id": "norm-050",
+      "label": "GLASSES VS CONTACT LENSES",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "appearance_choice",
+      "groups": [
+        "GLASSES",
+        "CONTACT LENSES",
+        "NO CORRECTION"
+      ],
+      "introduction": "Vision correction is practical but also carries appearance stereotypes and style meanings.",
+      "relationTags": [
+        "body",
+        "appearance",
+        "health_access",
+        "style"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not imply vision correction is merely aesthetic.",
+      "sourceIds": []
+    },
+    {
+      "order": 51,
+      "id": "norm-051",
+      "label": "NATURAL VS DYED HAIR",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "appearance_norm",
+      "groups": [
+        "NATURAL",
+        "DYED",
+        "FANTASY COLOUR"
+      ],
+      "introduction": "Hair colour can be read as a signal of professionalism, conformity, creativity or subcultural identity.",
+      "relationTags": [
+        "appearance",
+        "workplace",
+        "subculture",
+        "style"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Workplace meanings vary; avoid universal claims.",
+      "sourceIds": []
+    },
+    {
+      "order": 52,
+      "id": "norm-052",
+      "label": "CLEAN-SHAVEN VS BEARD",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "grooming_norm",
+      "groups": [
+        "CLEAN-SHAVEN",
+        "STUBBLE",
+        "BEARD"
+      ],
+      "introduction": "Facial-hair choices carry gendered, professional and cultural meanings.",
+      "relationTags": [
+        "appearance",
+        "gender_norm",
+        "workplace",
+        "grooming"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Needs context-specific case research.",
+      "sourceIds": []
+    },
+    {
+      "order": 53,
+      "id": "norm-053",
+      "label": "TATTOOS VS NO TATTOOS",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "appearance_norm",
+      "groups": [
+        "TATTOOS",
+        "NO TATTOOS",
+        "PIERCINGS"
+      ],
+      "introduction": "Visible body modification can become a boundary between conventional and alternative appearance.",
+      "relationTags": [
+        "appearance",
+        "subculture",
+        "workplace",
+        "identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not infer behaviour or competence from tattoos.",
+      "sourceIds": []
+    },
+    {
+      "order": 54,
+      "id": "norm-054",
+      "label": "CROCS: FASHION OR FASHION CRIME?",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "fashion_controversy",
+      "groups": [
+        "CROCS",
+        "NO CROCS"
+      ],
+      "introduction": "A practical shoe became a recurring online debate about taste, comfort and fashion legitimacy.",
+      "relationTags": [
+        "fashion",
+        "internet_debate",
+        "preference"
+      ],
+      "evidenceStatus": "DOCUMENTED CULTURAL DEBATE",
+      "editorialNote": "A comic style dispute.",
+      "sourceIds": [
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 55,
+      "id": "norm-055",
+      "label": "THRIFTED VS NEW CLOTHES",
+      "cluster": "FASHION / APPEARANCE",
+      "classificationType": "consumption_identity",
+      "groups": [
+        "SECOND-HAND",
+        "NEW",
+        "VINTAGE"
+      ],
+      "introduction": "Clothing acquisition can signal sustainability, budget, taste, exclusivity or attitudes toward fast fashion.",
+      "relationTags": [
+        "fashion",
+        "class",
+        "ethics",
+        "consumption"
+      ],
+      "evidenceStatus": "CULTURAL / STATUS CANDIDATE",
+      "editorialNote": "Second-hand should not be equated with low status.",
+      "sourceIds": []
+    },
+    {
+      "order": 56,
+      "id": "norm-056",
+      "label": "ZODIAC SIGN",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "birth_date_typology",
+      "groups": [
+        "ARIES",
+        "TAURUS",
+        "GEMINI",
+        "CANCER",
+        "LEO",
+        "VIRGO",
+        "LIBRA",
+        "SCORPIO",
+        "SAGITTARIUS",
+        "CAPRICORN",
+        "AQUARIUS",
+        "PISCES"
+      ],
+      "introduction": "A birth date is mapped to one of twelve signs, used in popular culture as shorthand for personality and compatibility.",
+      "relationTags": [
+        "personality",
+        "birth_date",
+        "stereotype",
+        "multi_category"
+      ],
+      "evidenceStatus": "DOCUMENTED STEREOTYPE RESEARCH",
+      "editorialNote": "Research documents sign-based stereotypes and discrimination in a specific Chinese context; astrology is not a validated personality test.",
+      "sourceIds": [
+        "zodiac"
+      ]
+    },
+    {
+      "order": 57,
+      "id": "norm-057",
+      "label": "MBTI TYPE",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "personality_typology",
+      "groups": [
+        "ISTJ",
+        "ISFJ",
+        "INFJ",
+        "INTJ",
+        "ISTP",
+        "ISFP",
+        "INFP",
+        "INTP",
+        "ESTP",
+        "ESFP",
+        "ENFP",
+        "ENTP",
+        "ESTJ",
+        "ESFJ",
+        "ENFJ",
+        "ENTJ"
+      ],
+      "introduction": "The 16-type framework is widely used online as an identity label and can shape first impressions.",
+      "relationTags": [
+        "personality",
+        "online_identity",
+        "multi_category"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL-MEDIA RESEARCH",
+      "editorialNote": "A popular typology, not a definitive scientific classification.",
+      "sourceIds": [
+        "mbti"
+      ]
+    },
+    {
+      "order": 58,
+      "id": "norm-058",
+      "label": "INTROVERT VS EXTROVERT",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "personality_dimension",
+      "groups": [
+        "INTROVERT",
+        "EXTROVERT",
+        "AMBIVERT"
+      ],
+      "introduction": "A personality dimension is simplified into social identity labels used to explain behaviour or compatibility.",
+      "relationTags": [
+        "personality",
+        "binary",
+        "identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "More continuous than a strict binary.",
+      "sourceIds": []
+    },
+    {
+      "order": 59,
+      "id": "norm-059",
+      "label": "MORNING PERSON VS NIGHT OWL",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "chronotype",
+      "groups": [
+        "MORNING TYPE",
+        "EVENING TYPE",
+        "NEITHER"
+      ],
+      "introduction": "Daily activity preference can become a moralised distinction between early risers and late sleepers.",
+      "relationTags": [
+        "lifestyle",
+        "time",
+        "productivity",
+        "stereotype"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not present one chronotype as morally superior.",
+      "sourceIds": []
+    },
+    {
+      "order": 60,
+      "id": "norm-060",
+      "label": "BLOOD TYPE PERSONALITY",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "pseudoscientific_typology",
+      "groups": [
+        "A",
+        "B",
+        "AB",
+        "O"
+      ],
+      "introduction": "In Japan, popular blood-type stereotypes have associated ABO groups with personality despite a lack of empirical support for the claimed link.",
+      "relationTags": [
+        "body",
+        "birth_category",
+        "stereotype",
+        "arbitrary_proxy"
+      ],
+      "evidenceStatus": "DOCUMENTED STEREOTYPE AND BIAS RESEARCH",
+      "editorialNote": "A strong example of an arbitrary marker acquiring social meaning; personality prediction is unsupported.",
+      "sourceIds": [
+        "bloodtype",
+        "bloodtype_bias"
+      ]
+    },
+    {
+      "order": 61,
+      "id": "norm-061",
+      "label": "LOVE LANGUAGES",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "relationship_typology",
+      "groups": [
+        "WORDS",
+        "QUALITY TIME",
+        "GIFTS",
+        "ACTS OF SERVICE",
+        "TOUCH"
+      ],
+      "introduction": "A popular relationship framework sorts expressions of affection into five categories used in self-description and compatibility talk.",
+      "relationTags": [
+        "personality",
+        "relationship",
+        "self_typing",
+        "multi_category"
+      ],
+      "evidenceStatus": "POPULAR FRAMEWORK / RESEARCH CANDIDATE",
+      "editorialNote": "A popular self-help framework, not a diagnostic tool.",
+      "sourceIds": []
+    },
+    {
+      "order": 62,
+      "id": "norm-062",
+      "label": "ATTACHMENT STYLE",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "psychological_typology",
+      "groups": [
+        "SECURE",
+        "ANXIOUS",
+        "AVOIDANT",
+        "DISORGANISED"
+      ],
+      "introduction": "Attachment terminology is used online to classify relationship behaviour, sometimes simplifying complex patterns into fixed identities.",
+      "relationTags": [
+        "psychology",
+        "relationship",
+        "self_typing",
+        "multi_category"
+      ],
+      "evidenceStatus": "POPULAR ONLINE CLASSIFICATION",
+      "editorialNote": "Do not diagnose people or imply labels are permanent.",
+      "sourceIds": []
+    },
+    {
+      "order": 63,
+      "id": "norm-063",
+      "label": "ENNEAGRAM TYPE",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "personality_typology",
+      "groups": [
+        "ONE",
+        "TWO",
+        "THREE",
+        "FOUR",
+        "FIVE",
+        "SIX",
+        "SEVEN",
+        "EIGHT",
+        "NINE"
+      ],
+      "introduction": "The Enneagram assigns people to nine types and is used in coaching, self-description and online communities.",
+      "relationTags": [
+        "personality",
+        "self_typing",
+        "multi_category"
+      ],
+      "evidenceStatus": "POPULAR FRAMEWORK / RESEARCH CANDIDATE",
+      "editorialNote": "Present as a typology, not a validated hierarchy.",
+      "sourceIds": []
+    },
+    {
+      "order": 64,
+      "id": "norm-064",
+      "label": "HOGWARTS HOUSE",
+      "cluster": "PERSONALITY / SELF-TYPING",
+      "classificationType": "fictional_identity",
+      "groups": [
+        "GRYFFINDOR",
+        "SLYTHERIN",
+        "RAVENCLAW",
+        "HUFFLEPUFF"
+      ],
+      "introduction": "A fictional sorting system became a real-world identity label used by fans to describe values and personality.",
+      "relationTags": [
+        "fiction",
+        "fandom",
+        "identity",
+        "multi_category"
+      ],
+      "evidenceStatus": "CULTURAL / FANDOM PRACTICE",
+      "editorialNote": "A playful identity category, not a measure of character.",
+      "sourceIds": [
+        "fandom_hierarchy"
+      ]
+    },
+    {
+      "order": 65,
+      "id": "norm-065",
+      "label": "CAT PERSON VS DOG PERSON",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "pet_identity",
+      "groups": [
+        "CAT PERSON",
+        "DOG PERSON",
+        "BOTH",
+        "NEITHER"
+      ],
+      "introduction": "Pet preference is used as shorthand for personality, lifestyle and social identity.",
+      "relationTags": [
+        "lifestyle",
+        "preference",
+        "identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Avoid claims that pet preference reliably predicts personality.",
+      "sourceIds": []
+    },
+    {
+      "order": 66,
+      "id": "norm-066",
+      "label": "CITY VS COUNTRYSIDE",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "place_identity",
+      "groups": [
+        "CITY",
+        "SUBURB",
+        "COUNTRYSIDE"
+      ],
+      "introduction": "Where someone lives becomes a cultural distinction involving pace of life, taste, opportunity and perceived sophistication.",
+      "relationTags": [
+        "place",
+        "class",
+        "identity",
+        "culture"
+      ],
+      "evidenceStatus": "CULTURAL / CLASS CANDIDATE",
+      "editorialNote": "Do not rank residents; explore stereotypes attached to place.",
+      "sourceIds": []
+    },
+    {
+      "order": 67,
+      "id": "norm-067",
+      "label": "COFFEE VS TEA",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "consumption_identity",
+      "groups": [
+        "COFFEE",
+        "TEA",
+        "BOTH"
+      ],
+      "introduction": "A daily drink preference becomes a lifestyle identity and marker of taste or routine.",
+      "relationTags": [
+        "consumption",
+        "preference",
+        "identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Low-stakes preference unless linked to class-coded consumption.",
+      "sourceIds": []
+    },
+    {
+      "order": 68,
+      "id": "norm-068",
+      "label": "SPECIALTY COFFEE VS INSTANT COFFEE",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "taste_hierarchy",
+      "groups": [
+        "SPECIALTY",
+        "CHAIN",
+        "INSTANT",
+        "HOME BREW"
+      ],
+      "introduction": "Coffee knowledge and preparation can distinguish connoisseurship from convenience and mass-market taste.",
+      "relationTags": [
+        "taste",
+        "class",
+        "consumption",
+        "expertise"
+      ],
+      "evidenceStatus": "STATUS / CULTURAL CAPITAL RESEARCH",
+      "editorialNote": "Do not shame convenience or budget choices.",
+      "sourceIds": []
+    },
+    {
+      "order": 69,
+      "id": "norm-069",
+      "label": "WINE CONNOISSEUR VS CASUAL DRINKER",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "taste_hierarchy",
+      "groups": [
+        "COLLECTOR",
+        "ENTHUSIAST",
+        "CASUAL",
+        "NON-DRINKER"
+      ],
+      "introduction": "Wine vocabulary, provenance and knowledge can act as cultural signals distinguishing insiders from casual consumers.",
+      "relationTags": [
+        "taste",
+        "class",
+        "expertise",
+        "consumption"
+      ],
+      "evidenceStatus": "STATUS / CULTURAL CAPITAL RESEARCH",
+      "editorialNote": "Non-drinkers are not a lower tier.",
+      "sourceIds": []
+    },
+    {
+      "order": 70,
+      "id": "norm-070",
+      "label": "BOOK READER VS SCREEN READER",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "media_preference",
+      "groups": [
+        "PRINT",
+        "E-BOOK",
+        "AUDIOBOOK",
+        "MIXED"
+      ],
+      "introduction": "Reading format is debated through ideas of attention, authenticity, accessibility and ownership.",
+      "relationTags": [
+        "media",
+        "technology",
+        "culture",
+        "preference"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Do not claim one format produces better readers.",
+      "sourceIds": []
+    },
+    {
+      "order": 71,
+      "id": "norm-071",
+      "label": "GYM CULTURE",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "fitness_identity",
+      "groups": [
+        "GYM REGULAR",
+        "HOME WORKOUT",
+        "OUTDOOR",
+        "NON-EXERCISER"
+      ],
+      "introduction": "Exercise setting and frequency become lifestyle labels and social signals, sometimes carrying moral judgement.",
+      "relationTags": [
+        "lifestyle",
+        "body",
+        "fitness",
+        "identity"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Avoid moralising activity level or health status.",
+      "sourceIds": [
+        "bro_votes"
+      ]
+    },
+    {
+      "order": 72,
+      "id": "norm-072",
+      "label": "TRAVEL STYLE",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "travel_identity",
+      "groups": [
+        "BACKPACKER",
+        "PACKAGE TOUR",
+        "LUXURY TRAVEL",
+        "LOCAL-FOCUSED"
+      ],
+      "introduction": "Travel style becomes a status distinction, with authenticity, budget and comfort used to judge other travellers.",
+      "relationTags": [
+        "lifestyle",
+        "class",
+        "consumption",
+        "identity"
+      ],
+      "evidenceStatus": "CULTURAL / STATUS CANDIDATE",
+      "editorialNote": "Do not assume travel style reveals income or openness.",
+      "sourceIds": []
+    },
+    {
+      "order": 73,
+      "id": "norm-073",
+      "label": "CAR TRANSMISSION",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "technical_preference",
+      "groups": [
+        "MANUAL",
+        "AUTOMATIC"
+      ],
+      "introduction": "Transmission preference is tied to driving skill, tradition and authenticity in some enthusiast debates.",
+      "relationTags": [
+        "technology",
+        "hobby",
+        "skill",
+        "preference"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Keep as a hobby dispute.",
+      "sourceIds": []
+    },
+    {
+      "order": 74,
+      "id": "norm-074",
+      "label": "SNEAKERS WITH FORMAL WEAR",
+      "cluster": "LIFESTYLE / TASTE",
+      "classificationType": "dress_code",
+      "groups": [
+        "SNEAKERS",
+        "DRESS SHOES",
+        "MIXED"
+      ],
+      "introduction": "Combining casual footwear with formal clothing marks different ideas of professionalism and contemporary style.",
+      "relationTags": [
+        "fashion",
+        "workplace",
+        "class",
+        "norm"
+      ],
+      "evidenceStatus": "CULTURAL / STYLE CANDIDATE",
+      "editorialNote": "Meaning depends on context and dress code.",
+      "sourceIds": []
+    },
+    {
+      "order": 75,
+      "id": "norm-075",
+      "label": "CREDIT SCORE",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "institutional_tiering",
+      "groups": [
+        "POOR",
+        "FAIR",
+        "GOOD",
+        "VERY GOOD",
+        "EXCEPTIONAL"
+      ],
+      "introduction": "Credit histories are converted into scores and bands that lenders may use when assessing access to credit and loan terms.",
+      "relationTags": [
+        "institution",
+        "finance",
+        "ranking",
+        "gatekeeping"
+      ],
+      "evidenceStatus": "DOCUMENTED INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "FICO bands are common base-score categories, not universal across all models.",
+      "sourceIds": [
+        "class_taste"
+      ]
+    },
+    {
+      "order": 76,
+      "id": "norm-076",
+      "label": "UNIVERSITY PRESTIGE",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "institutional_status",
+      "groups": [
+        "ELITE",
+        "HIGHLY SELECTIVE",
+        "BROAD-ACCESS",
+        "OTHER"
+      ],
+      "introduction": "Institutional reputation and selectivity become proxies for individual ability and social status.",
+      "relationTags": [
+        "education",
+        "class",
+        "prestige",
+        "gatekeeping"
+      ],
+      "evidenceStatus": "SOCIAL / INSTITUTIONAL PRACTICE",
+      "editorialNote": "Institutional tier is not a measure of individual worth or ability.",
+      "sourceIds": []
+    },
+    {
+      "order": 77,
+      "id": "norm-077",
+      "label": "PUBLIC VS PRIVATE SCHOOL",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "education_access",
+      "groups": [
+        "PUBLIC",
+        "PRIVATE",
+        "INDEPENDENT"
+      ],
+      "introduction": "School sector can signal differences in funding, access, networks and perceived prestige, depending on national context.",
+      "relationTags": [
+        "education",
+        "class",
+        "institution",
+        "access"
+      ],
+      "evidenceStatus": "SOCIAL / INSTITUTIONAL PRACTICE",
+      "editorialNote": "Definitions vary by country.",
+      "sourceIds": []
+    },
+    {
+      "order": 78,
+      "id": "norm-078",
+      "label": "STEM VS HUMANITIES",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "disciplinary_hierarchy",
+      "groups": [
+        "STEM",
+        "HUMANITIES",
+        "ARTS",
+        "INTERDISCIPLINARY"
+      ],
+      "introduction": "Academic disciplines are ranked by perceived employability, difficulty, prestige or economic value.",
+      "relationTags": [
+        "education",
+        "profession",
+        "prestige",
+        "discipline"
+      ],
+      "evidenceStatus": "CULTURAL / INSTITUTIONAL DEBATE",
+      "editorialNote": "The hierarchy is not objective or universal.",
+      "sourceIds": []
+    },
+    {
+      "order": 79,
+      "id": "norm-079",
+      "label": "ACADEMIC VS VOCATIONAL EDUCATION",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "education_track",
+      "groups": [
+        "ACADEMIC",
+        "VOCATIONAL",
+        "APPRENTICESHIP"
+      ],
+      "introduction": "Education pathways are socially ranked, with academic routes often treated as more prestigious in some contexts.",
+      "relationTags": [
+        "education",
+        "class",
+        "institution",
+        "gatekeeping"
+      ],
+      "evidenceStatus": "SOCIAL / INSTITUTIONAL PRACTICE",
+      "editorialNote": "Vocational pathways have different status in different systems.",
+      "sourceIds": []
+    },
+    {
+      "order": 80,
+      "id": "norm-080",
+      "label": "WHITE-COLLAR VS BLUE-COLLAR",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "occupational_class",
+      "groups": [
+        "WHITE-COLLAR",
+        "BLUE-COLLAR",
+        "SERVICE",
+        "CARE"
+      ],
+      "introduction": "Occupations are grouped by work conditions and social perception, and these labels carry assumptions about class and status.",
+      "relationTags": [
+        "work",
+        "class",
+        "occupation",
+        "status"
+      ],
+      "evidenceStatus": "SOCIAL CLASSIFICATION",
+      "editorialNote": "The categories do not capture all kinds of labour.",
+      "sourceIds": []
+    },
+    {
+      "order": 81,
+      "id": "norm-081",
+      "label": "REMOTE VS OFFICE WORK",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "workplace_norm",
+      "groups": [
+        "REMOTE",
+        "HYBRID",
+        "OFFICE-BASED"
+      ],
+      "introduction": "Work location became a visible distinction in debates about productivity, flexibility, trust and professional commitment.",
+      "relationTags": [
+        "work",
+        "class",
+        "technology",
+        "norm"
+      ],
+      "evidenceStatus": "CONTEMPORARY WORKPLACE DEBATE",
+      "editorialNote": "Do not infer productivity from location.",
+      "sourceIds": [
+        "credit_fico",
+        "credit_cfpb"
+      ]
+    },
+    {
+      "order": 82,
+      "id": "norm-082",
+      "label": "EMPLOYEE VS ENTREPRENEUR",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "work_identity",
+      "groups": [
+        "EMPLOYEE",
+        "SELF-EMPLOYED",
+        "FOUNDER"
+      ],
+      "introduction": "Work status is framed through competing ideals of security, autonomy, ambition and risk-taking.",
+      "relationTags": [
+        "work",
+        "identity",
+        "class",
+        "status"
+      ],
+      "evidenceStatus": "CULTURAL / WORKPLACE DEBATE",
+      "editorialNote": "Do not romanticise entrepreneurship or devalue employment.",
+      "sourceIds": [
+        "class_taste"
+      ]
+    },
+    {
+      "order": 83,
+      "id": "norm-083",
+      "label": "HOMEOWNER VS RENTER",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "asset_status",
+      "groups": [
+        "HOMEOWNER",
+        "MORTGAGE HOLDER",
+        "RENTER"
+      ],
+      "introduction": "Housing tenure shapes wealth accumulation and security and can become a social status marker.",
+      "relationTags": [
+        "housing",
+        "wealth",
+        "class",
+        "institution"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "Tenure is not a personal virtue or failure.",
+      "sourceIds": [
+        "class_taste"
+      ]
+    },
+    {
+      "order": 84,
+      "id": "norm-084",
+      "label": "POSTCODE / NEIGHBOURHOOD",
+      "cluster": "INSTITUTION / CLASS",
+      "classificationType": "place_based_sorting",
+      "groups": [
+        "HIGH-STATUS AREA",
+        "LOW-STATUS AREA",
+        "MIXED"
+      ],
+      "introduction": "Geographic location acts as a proxy for income, school access, services and perceived desirability.",
+      "relationTags": [
+        "place",
+        "class",
+        "housing",
+        "gatekeeping"
+      ],
+      "evidenceStatus": "SOCIAL SORTING RESEARCH CANDIDATE",
+      "editorialNote": "Use documented local cases; do not label real neighbourhoods without evidence.",
+      "sourceIds": [
+        "passport"
+      ]
+    },
+    {
+      "order": 85,
+      "id": "norm-085",
+      "label": "INCOME BRACKET",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "economic_tiering",
+      "groups": [
+        "LOW",
+        "MIDDLE",
+        "HIGH",
+        "TOP INCOME"
+      ],
+      "introduction": "Continuous income is divided into bands that determine eligibility, policy targeting and public descriptions of class.",
+      "relationTags": [
+        "economy",
+        "class",
+        "ranking",
+        "institution"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "Thresholds vary by country, household size and year.",
+      "sourceIds": [
+        "class_taste",
+        "status_signals"
+      ]
+    },
+    {
+      "order": 86,
+      "id": "norm-086",
+      "label": "JOB PRESTIGE",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "occupational_status",
+      "groups": [
+        "HIGH-PRESTIGE",
+        "MID-PRESTIGE",
+        "LOW-PRESTIGE",
+        "UNRANKED"
+      ],
+      "introduction": "Occupations are assigned differing levels of social prestige shaped by income, education, authority and cultural assumptions.",
+      "relationTags": [
+        "work",
+        "class",
+        "prestige",
+        "ranking"
+      ],
+      "evidenceStatus": "SOCIAL RESEARCH CANDIDATE",
+      "editorialNote": "Use a named national occupational prestige scale before showing ranks.",
+      "sourceIds": [
+        "height"
+      ]
+    },
+    {
+      "order": 87,
+      "id": "norm-087",
+      "label": "FIRST-GENERATION VS LEGACY STUDENT",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "educational_heritage",
+      "groups": [
+        "FIRST-GENERATION",
+        "CONTINUING-GENERATION",
+        "LEGACY"
+      ],
+      "introduction": "Family educational history and alumni connections shape how students are classified and how elite access is debated.",
+      "relationTags": [
+        "education",
+        "class",
+        "family",
+        "access"
+      ],
+      "evidenceStatus": "INSTITUTIONAL DEBATE",
+      "editorialNote": "Definitions vary by institution.",
+      "sourceIds": [
+        "social_bias_frames"
+      ]
+    },
+    {
+      "order": 88,
+      "id": "norm-088",
+      "label": "PASSPORT MOBILITY",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "nationality_gatekeeping",
+      "groups": [
+        "HIGH-MOBILITY",
+        "MID-MOBILITY",
+        "LOW-MOBILITY"
+      ],
+      "introduction": "Passports are ranked by destinations accessible without a prior visa, creating unequal mobility based on citizenship.",
+      "relationTags": [
+        "nationality",
+        "mobility",
+        "institution",
+        "ranking"
+      ],
+      "evidenceStatus": "DOCUMENTED INTERNATIONAL INDEX",
+      "editorialNote": "Rankings change; include index date and methodology.",
+      "sourceIds": []
+    },
+    {
+      "order": 89,
+      "id": "norm-089",
+      "label": "HIGHBROW VS LOWBROW TASTE",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "cultural_capital",
+      "groups": [
+        "HIGHBROW",
+        "POPULAR",
+        "LOWBROW",
+        "MIXED"
+      ],
+      "introduction": "Cultural preferences become symbolic boundaries used to distinguish social groups and signal cultural capital.",
+      "relationTags": [
+        "class",
+        "taste",
+        "culture",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL THEORY / RESEARCH",
+      "editorialNote": "Do not endorse the hierarchy; show how labels are constructed.",
+      "sourceIds": []
+    },
+    {
+      "order": 90,
+      "id": "norm-090",
+      "label": "HEIGHT",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "body_based_sorting",
+      "groups": [
+        "TALL",
+        "SHORT",
+        "CONTINUOUS MEASUREMENT"
+      ],
+      "introduction": "A continuous physical measurement becomes a social threshold used in dating, employment or status judgements.",
+      "relationTags": [
+        "body",
+        "measurement",
+        "appearance",
+        "bias"
+      ],
+      "evidenceStatus": "DOCUMENTED DISCRIMINATION RESEARCH",
+      "editorialNote": "A study found a height premium in a specific Chinese labour-market dataset; do not generalise globally.",
+      "sourceIds": [
+        "gender_forms",
+        "social_bias_frames"
+      ]
+    },
+    {
+      "order": 91,
+      "id": "norm-091",
+      "label": "BODY SIZE / BMI CATEGORY",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "medicalized_body_sorting",
+      "groups": [
+        "UNDERWEIGHT",
+        "NORMAL RANGE",
+        "OVERWEIGHT",
+        "OBESE"
+      ],
+      "introduction": "A body measurement is divided into named categories that influence healthcare, public policy and social stigma.",
+      "relationTags": [
+        "body",
+        "health",
+        "measurement",
+        "institution"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "BMI has limitations; not a complete measure of health or worth.",
+      "sourceIds": []
+    },
+    {
+      "order": 92,
+      "id": "norm-092",
+      "label": "SHOE SIZE",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "body_measurement",
+      "groups": [
+        "SMALL",
+        "MEDIUM",
+        "LARGE (RELATIVE TO A SIZE SYSTEM)"
+      ],
+      "introduction": "Foot length is converted into standardised size categories that vary across sizing systems and shape product access.",
+      "relationTags": [
+        "body",
+        "measurement",
+        "standardisation",
+        "consumer"
+      ],
+      "evidenceStatus": "INSTITUTIONAL / PRODUCT CLASSIFICATION",
+      "editorialNote": "Size bands vary by region and brand.",
+      "sourceIds": []
+    },
+    {
+      "order": 93,
+      "id": "norm-093",
+      "label": "BEAUTY RATING",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "appearance_scoring",
+      "groups": [
+        "1–10 SCALE",
+        "ATTRACTIVE-UNATTRACTIVE"
+      ],
+      "introduction": "People are assigned attractiveness scores, turning subjective judgements into an apparent ranking system.",
+      "relationTags": [
+        "appearance",
+        "scoring",
+        "status",
+        "bias"
+      ],
+      "evidenceStatus": "ONLINE CULTURE / RESEARCH CANDIDATE",
+      "editorialNote": "Do not score real people; examine the rating mechanism.",
+      "sourceIds": []
+    },
+    {
+      "order": 94,
+      "id": "norm-094",
+      "label": "SKIN TONE / COLORISM",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "appearance_based_hierarchy",
+      "groups": [
+        "LIGHTER SKIN",
+        "DARKER SKIN",
+        "CONTINUUM"
+      ],
+      "introduction": "Skin tone can be used as a basis for colourism, where lighter or darker complexions are assigned unequal social value within a specific society.",
+      "relationTags": [
+        "appearance",
+        "race",
+        "colourism",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL PHENOMENON / RESEARCH REQUIRED",
+      "editorialNote": "Do not treat skin tone as a neutral aesthetic preference. Use a specific cultural and historical context; never imply a universal scale.",
+      "sourceIds": []
+    },
+    {
+      "order": 95,
+      "id": "norm-095",
+      "label": "RACE / ETHNICITY CATEGORIES",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "institutional_identity_classification",
+      "groups": [
+        "CONTEXT-SPECIFIC ETHNIC OR RACIAL CATEGORIES"
+      ],
+      "introduction": "Institutions use racial and ethnic categories to record populations, monitor inequality or allocate services; the categories and meanings vary across place and time.",
+      "relationTags": [
+        "identity",
+        "race",
+        "ethnicity",
+        "institution",
+        "data_collection"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION / CONTEXT REQUIRED",
+      "editorialNote": "Do not universalise categories across countries or cultures. Explain who created the categories and for what purpose.",
+      "sourceIds": []
+    },
+    {
+      "order": 96,
+      "id": "norm-096",
+      "label": "CITIZENSHIP STATUS",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "legal_status_sorting",
+      "groups": [
+        "CITIZEN",
+        "PERMANENT RESIDENT",
+        "TEMPORARY VISA",
+        "REFUGEE",
+        "UNDOCUMENTED"
+      ],
+      "introduction": "Legal status determines different rights, mobility and access to work or public services, depending on national law.",
+      "relationTags": [
+        "nationality",
+        "law",
+        "mobility",
+        "institution",
+        "gatekeeping"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "Highly context-dependent. Use jurisdiction-specific law and avoid treating legal status as personal worth.",
+      "sourceIds": []
+    },
+    {
+      "order": 97,
+      "id": "norm-097",
+      "label": "DISABILITY STATUS",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "access_classification",
+      "groups": [
+        "DISABLED",
+        "NON-DISABLED",
+        "SPECIFIC ACCESS NEEDS"
+      ],
+      "introduction": "Administrative systems classify disability to determine eligibility, accommodations and access, while the categories may not capture the full range of lived experience.",
+      "relationTags": [
+        "body",
+        "access",
+        "institution",
+        "identity",
+        "classification"
+      ],
+      "evidenceStatus": "INSTITUTIONAL CLASSIFICATION / CONTEXT REQUIRED",
+      "editorialNote": "Avoid a simple deficit model. Show how environments and systems create barriers as well as how categories grant access.",
+      "sourceIds": []
+    },
+    {
+      "order": 98,
+      "id": "norm-098",
+      "label": "RELIGIOUS AFFILIATION",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "belief_identity_classification",
+      "groups": [
+        "RELIGIOUS",
+        "DENOMINATION-SPECIFIC",
+        "NO RELIGION",
+        "OTHER"
+      ],
+      "introduction": "Religious affiliation can function as a personal identity and, in some contexts, a basis for community belonging, stereotyping or institutional distinction.",
+      "relationTags": [
+        "identity",
+        "belief",
+        "community",
+        "institution"
+      ],
+      "evidenceStatus": "RESEARCH CANDIDATE",
+      "editorialNote": "Handle respectfully and contextually; do not use religion as a joke or assume beliefs from affiliation.",
+      "sourceIds": []
+    },
+    {
+      "order": 99,
+      "id": "norm-099",
+      "label": "SOCIAL CLASS",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "class_hierarchy",
+      "groups": [
+        "WORKING CLASS",
+        "MIDDLE CLASS",
+        "UPPER CLASS",
+        "OTHER"
+      ],
+      "introduction": "Social class labels group people through combinations of income, occupation, education, wealth and cultural signals.",
+      "relationTags": [
+        "class",
+        "wealth",
+        "education",
+        "occupation",
+        "status"
+      ],
+      "evidenceStatus": "DOCUMENTED SOCIAL THEORY / RESEARCH",
+      "editorialNote": "Definitions vary by country and research framework. Do not reduce class to income alone.",
+      "sourceIds": []
+    },
+    {
+      "order": 100,
+      "id": "norm-100",
+      "label": "GENDER",
+      "cluster": "STRUCTURAL / IDENTITY",
+      "classificationType": "identity_data_classification",
+      "groups": [
+        "MAN",
+        "WOMAN (BINARY FORM FIELD)"
+      ],
+      "introduction": "Some forms reduce gender to two options, making a complex identity into a limited data field that determines what the system can record.",
+      "relationTags": [
+        "identity",
+        "gender",
+        "binary",
+        "institution",
+        "data_collection"
+      ],
+      "evidenceStatus": "DOCUMENTED INSTITUTIONAL CLASSIFICATION",
+      "editorialNote": "Final reveal. MAN / WOMAN are not an exhaustive account of gender identities.",
+      "sourceIds": []
+    }
+  ],
+  "sources": {
+    "neal_settle": {
+      "title": "Let's Settle This",
+      "publisher": "Neal.fun",
+      "date": "",
+      "url": "https://neal.fun/lets-settle-this/",
+      "sourceType": "curated internet-debate collection"
+    },
+    "bro_votes": {
+      "title": "BRO Votes — Just for laughs",
+      "publisher": "BRO.com",
+      "date": "",
+      "url": "https://bro.com/vote",
+      "sourceType": "internet-debate poll collection"
+    },
+    "sock_guardian": {
+      "title": "What are ‘millennial socks’ and are they really a crime against fashion?",
+      "publisher": "The Guardian",
+      "date": "2024-06-23",
+      "url": "https://www.theguardian.com/culture/article/2024/jun/23/ankle-socks-millennials-fashion-crew-sock-gen-z",
+      "sourceType": "journalism"
+    },
+    "sock_vogue": {
+      "title": "Gen Z vs Millennials: Who Will Win the Great Sock Debate?",
+      "publisher": "Vogue",
+      "date": "2024-07-22",
+      "url": "https://www.vogue.com/article/gen-z-vs-millennials-who-will-win-the-great-sock-debate",
+      "sourceType": "journalism"
+    },
+    "pcmr": {
+      "title": "The Glorious PC Gaming Master Race",
+      "publisher": "Know Your Meme",
+      "date": "2024-12-23",
+      "url": "https://knowyourmeme.com/memes/the-glorious-pc-gaming-master-race",
+      "sourceType": "documented internet meme"
+    },
+    "console_wars": {
+      "title": "Console Wars / Console Debates",
+      "publisher": "Know Your Meme",
+      "date": "",
+      "url": "https://knowyourmeme.com/memes/console-wars-console-debates",
+      "sourceType": "documented internet meme"
+    },
+    "mac_pc": {
+      "title": "Mac vs PC",
+      "publisher": "Know Your Meme",
+      "date": "",
+      "url": "https://knowyourmeme.com/memes/mac-vs-pc",
+      "sourceType": "documented internet meme"
+    },
+    "meme_elitism": {
+      "title": "Meme Elitism",
+      "publisher": "Know Your Meme",
+      "date": "",
+      "url": "https://knowyourmeme.com/memes/cultures/meme-elitism",
+      "sourceType": "documented internet subculture"
+    },
+    "old_money": {
+      "title": "Old Money Aesthetic / Quiet Luxury",
+      "publisher": "Know Your Meme",
+      "date": "2025-01-27",
+      "url": "https://knowyourmeme.com/memes/old-money-aesthetic-quiet-luxury",
+      "sourceType": "documented internet trend"
+    },
+    "sneakerheads": {
+      "title": "Sneakerheads",
+      "publisher": "Know Your Meme",
+      "date": "2025-01-29",
+      "url": "https://knowyourmeme.com/memes/subcultures/sneakerheads",
+      "sourceType": "documented subculture"
+    },
+    "fandom_hierarchy": {
+      "title": "Online Fandom: Social Identity and Social Hierarchy of Hallyu Fans",
+      "publisher": "Journal for Undergraduate Ethnography",
+      "date": "2019-03-12",
+      "url": "https://ojs.library.dal.ca/JUE/article/view/8885",
+      "sourceType": "academic ethnography"
+    },
+    "fandom_identity": {
+      "title": "'I’m Passive yet devoted': reconstructing fan identity and hierarchy in the transcultural landscape",
+      "publisher": "Humanities and Social Sciences Communications",
+      "date": "2025-04-07",
+      "url": "https://doi.org/10.1057/s41599-025-04798-9",
+      "sourceType": "peer-reviewed research"
+    },
+    "accent_meta": {
+      "title": "Is Your Accent Right for the Job? A Meta-Analysis on Accent Bias in Hiring Decisions",
+      "publisher": "PubMed",
+      "date": "2024-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36326202/",
+      "sourceType": "peer-reviewed meta-analysis"
+    },
+    "accent_meta2": {
+      "title": "Do ethnic, migration-based, and regional language varieties put applicants at a disadvantage?",
+      "publisher": "Applied Psychology",
+      "date": "2024-03-17",
+      "url": "https://doi.org/10.1111/apps.12528",
+      "sourceType": "peer-reviewed meta-analysis"
+    },
+    "mbti": {
+      "title": "One MBTI does not Fit All: Perceptions and Usage of MBTI in Social Media Profiles",
+      "publisher": "ACM PACM HCI",
+      "date": "2025-10-16",
+      "url": "https://doi.org/10.1145/3757638",
+      "sourceType": "peer-reviewed research"
+    },
+    "bloodtype": {
+      "title": "No relationship between blood type and personality: Evidence from large-scale surveys in Japan and the US",
+      "publisher": "J-STAGE",
+      "date": "2014-06-25",
+      "url": "https://www.jstage.jst.go.jp/article/jjpsy/85/2/85_85.13016/_article/-char/en",
+      "sourceType": "peer-reviewed research"
+    },
+    "bloodtype_bias": {
+      "title": "Quantifying Social Construction: Evidence from blood type discrimination in Japan",
+      "publisher": "RIETI",
+      "date": "2025-02-25",
+      "url": "https://www.rieti.go.jp/en/publications/summary/25020013.html",
+      "sourceType": "research paper summary"
+    },
+    "height": {
+      "title": "Discrimination based on employer preferences: the height premium in China",
+      "publisher": "Journal of Policy Modeling",
+      "date": "2025",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0161893824001479",
+      "sourceType": "peer-reviewed research"
+    },
+    "status_signals": {
+      "title": "Distance and Alternative Signals of Status: A Unifying Framework",
+      "publisher": "Journal of Consumer Research",
+      "date": "2023-08",
+      "url": "https://academic.oup.com/jcr/article-abstract/50/2/322/6769896",
+      "sourceType": "peer-reviewed research"
+    },
+    "luxury_brand": {
+      "title": "Signaling Status with Luxury Goods: The Role of Brand Prominence",
+      "publisher": "Journal of Marketing",
+      "date": "2010",
+      "url": "https://doi.org/10.1509/jmkg.74.4.015",
+      "sourceType": "peer-reviewed research"
+    },
+    "hair_hiring": {
+      "title": "Does Hair Hurt Career Marketability? Investigating the Influence of Hairstyle on Hiring Decisions",
+      "publisher": "Academy of Management",
+      "date": "2017",
+      "url": "https://journals.aom.org/doi/10.5465/ambpp.2016.14301abstract",
+      "sourceType": "research abstract"
+    },
+    "credit_fico": {
+      "title": "What is a Credit Score?",
+      "publisher": "myFICO",
+      "date": "",
+      "url": "https://www.myfico.com/credit-education/credit-scores/",
+      "sourceType": "official scoring explanation"
+    },
+    "credit_cfpb": {
+      "title": "Understanding credit scores",
+      "publisher": "Consumer Financial Protection Bureau",
+      "date": "",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_building_blocks_activities_understanding-credit-scores_poster.pdf",
+      "sourceType": "government educational resource"
+    },
+    "class_taste": {
+      "title": "A Matter of Good Taste: The Antecedents, Mechanisms, and Consequences of Social Class Signaling",
+      "publisher": "UC eScholarship",
+      "date": "2021",
+      "url": "https://escholarship.org/uc/item/1ng60471",
+      "sourceType": "academic dissertation"
+    },
+    "green_bubble": {
+      "title": "Why green text bubble stigma is part of the anti-trust case against Apple",
+      "publisher": "NPR / LAist",
+      "date": "2024-03-28",
+      "url": "https://laist.com/npr-news/why-green-text-bubble-stigma-is-part-of-the-anti-trust-case-against-apple",
+      "sourceType": "journalism"
+    },
+    "social_bias_frames": {
+      "title": "Social Bias Frames (SBIC)",
+      "publisher": "Maarten Sap et al.",
+      "date": "2020",
+      "url": "https://maartensap.com/social-bias-frames/",
+      "sourceType": "research dataset"
+    },
+    "reddit_hyperlinks": {
+      "title": "Community Interaction and Conflict on the Web: Reddit Hyperlink Network",
+      "publisher": "Stanford SNAP",
+      "date": "",
+      "url": "https://snap.stanford.edu/data/soc-RedditHyperlinks.html",
+      "sourceType": "research dataset"
+    },
+    "reddit_conflict": {
+      "title": "Community Interaction and Conflict on the Web",
+      "publisher": "Stanford SNAP",
+      "date": "",
+      "url": "https://snap.stanford.edu/conflict/",
+      "sourceType": "research project"
+    },
+    "createdebate": {
+      "title": "CreateDebate Arguments dataset",
+      "publisher": "Hugging Face",
+      "date": "",
+      "url": "https://huggingface.co/datasets/azza1625/createdebate-arguments",
+      "sourceType": "structured debate dataset"
+    },
+    "zodiac": {
+      "title": "Disentangling stereotypes from social reality: Astrological stereotypes and discrimination in China",
+      "publisher": "PubMed",
+      "date": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32191065/",
+      "sourceType": "peer-reviewed research"
+    },
+    "gender_forms": {
+      "title": "ORARC Tip Sheet: Inclusive Demographic Data Collection",
+      "publisher": "Harvard University",
+      "date": "2020",
+      "url": "https://content.sph.harvard.edu/wwwhsph/sites/2352/2023/05/ORARC-Tip-Sheet-Inclusive-Demographic-Data-Collection.pdf",
+      "sourceType": "institutional guidance"
+    },
+    "passport": {
+      "title": "Henley Passport Index",
+      "publisher": "Henley & Partners",
+      "date": "",
+      "url": "https://www.henleyglobal.com/passport-index",
+      "sourceType": "published ranking / index"
+    }
+  }
+}
